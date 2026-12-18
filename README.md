@@ -1,16 +1,6 @@
 # 🛠️ Software Engineering (2301CS405)
 
-Laboratory practicals, Software Requirements Specification (SRS) deliverables, UML/system modeling diagrams, testing exercises, and previous university exam papers for the **Software Engineering (2301CS405)** coursework at Darshan University.
-
----
-
-## 🎓 Course & Project Details
-
-* **Course:** `2301CS405` — Software Engineering *(Theory: 3 | Practical: 2 | Credits: 4)*
-* **Program:** B.Tech. Computer Science & Engineering — Semester IV *(Academic Year 2026–27)*
-* **Institute:** Darshan Institute of Engineering & Technology, Darshan University
-* **Course Guide:** Prof. R. B. Gondaliya
-* **Course Project:** **Gym Management System**
+Laboratory practicals, Software Requirements Specification (SRS) deliverables, UML/system modeling diagrams, testing exercises, and previous exam papers for the **Software Engineering (2301CS405)** coursework.
 
 ---
 
@@ -34,7 +24,7 @@ software-engineering/
 │   ├── Lab-01/                                        # Project definition, 50 features, 27 user stories & SRS draft
 │   └── Lab-02/                                        # User stories, epics & prioritized product backlog
 │
-├── Paper/                                             # Previous Darshan University exam question papers
+├── Paper/                                             # Previous exam question papers
 │   ├── 2301CS405_273_Question_Paper.pdf               # Sem-5 | Winter-2024
 │   ├── 2301CS405_3095_Question_Paper.pdf              # Sem-4/5 | Summer-2025
 │   ├── 2301CS405_3464_Question_Paper.pdf              # Sem-4/5 | Winter-2025
@@ -49,7 +39,7 @@ software-engineering/
 * [`Lab/`](Lab/) — Practical lab submissions and project documentation:
   * [`Lab-01/`](Lab/Lab-01/) — [`Gym Management System 50 Website Points.pdf`](Lab/Lab-01/Gym%20Management%20System%2050%20Website%20Points.pdf), [`1. Gym Members (Customer App).txt`](Lab/Lab-01/1.%20Gym%20Members%20(Customer%20App).txt), and [`17122026010921PM.docx`](Lab/Lab-01/17122026010921PM.docx).
   * [`Lab-02/`](Lab/Lab-02/) — [`README.md`](Lab/Lab-02/README.md) (Epics, User Stories & Product Backlog tracker).
-* [`Paper/`](Paper/) — Past university question papers (`2301CS405`):
+* [`Paper/`](Paper/) — Previous exam question papers (`2301CS405`):
   * [`Winter-2024 (Sem-5)`](Paper/2301CS405_273_Question_Paper.pdf) · [`Summer-2025 (Sem-4/5)`](Paper/2301CS405_3095_Question_Paper.pdf) · [`Winter-2025 (Sem-4/5)`](Paper/2301CS405_3464_Question_Paper.pdf) · [`Summer-2026 (Sem-4)`](Paper/2301CS405_4220_5058140_Question_Paper.pdf)
 * [`PDF/`](PDF/) — Official lab manual ([`Lab Manual.pdf`](PDF/Lab%20Manual.pdf)).
 
@@ -85,11 +75,3 @@ The semester practicals center on designing and documenting a **Gym Management S
 | **13** | Black-Box Testing — Part 2 | Test Suites, Execution, Defect Reports & Traceability Matrix | ⚪ Planned |
 | **14** | Agile Project Management in Jira | Scrum Project, Epics, Sub-tasks, Sprints 1–2, Burndown Chart | ⚪ Planned |
 | **15** | API Documentation using Postman | Postman Collection, Env Variables, Tests, Mock Server & Docs | ⚪ Planned |
-
----
-
-## 👨‍💻 Author
-
-**Prince Amreliya**  
-* B.Tech. Computer Science & Engineering, Darshan University  
-* [GitHub](https://github.com/princeamareliya1) • [LinkedIn](https://www.linkedin.com/in/prince-amareliya-848723379)
