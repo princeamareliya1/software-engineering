@@ -1,0 +1,43 @@
+# Microsoft Office temporary & lock files
+~$*.doc
+~$*.docx
+~$*.xls
+~$*.xlsx
+~$*.ppt
+~$*.pptx
+*.tmp
+
+# Compiled binaries & object files (for Lab 11 C/Java exercises)
+*.exe
+*.out
+*.o
+*.obj
+*.class
+bin/
+build/
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment variables & logs
+.env
+.env.*
+!.env.example
+*.log
+
+# IDE & Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.lnk
