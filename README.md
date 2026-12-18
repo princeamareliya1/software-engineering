@@ -1,4 +1,4 @@
-# 🛠️ Software Engineering (2301CS405)
+# 🛠️ Software Engineering
 
 Laboratory practicals, Software Requirements Specification (SRS) deliverables, UML/system modeling diagrams, testing exercises, and previous exam papers for the **Software Engineering (2301CS405)** coursework.
 
