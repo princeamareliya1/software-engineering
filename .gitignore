@@ -41,3 +41,7 @@ env/
 Thumbs.db
 Desktop.ini
 *.lnk
+
+# Local-only exam prep notes (do not publish)
+exam-important-topics.html
+exam-answers.html
