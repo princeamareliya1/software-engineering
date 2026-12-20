@@ -30,8 +30,15 @@ software-engineering/
 │   ├── 2301CS405_3464_Question_Paper.pdf              # Sem-4/5 | Winter-2025
 │   └── 2301CS405_4220_5058140_Question_Paper.pdf      # Sem-4 | Summer-2026
 │
-└── PDF/                                               # Official laboratory manual
-    └── Lab Manual.pdf                                 # Labs 01–15 syllabus & exercises
+├── PDF/                                               # Official laboratory manual
+│   └── Lab Manual.pdf                                 # Labs 01–15 syllabus & exercises
+│
+└── PPT/                                               # Lecture presentations (Units 1–5)
+    ├── Ch-1.pptx                                      # Unit 1: Software Development Process (62 slides)
+    ├── Ch-2.pptx                                      # Unit 2: Agile Development (78 slides)
+    ├── Ch-3.pptx                                      # Unit 3: Software Analysis & Design (77 slides)
+    ├── Ch-4.pptx                                      # Unit 4: Coding, Testing & Quality Management (77 slides)
+    └── Ch-5.pptx                                      # Unit 5: Project & Configuration Management (70 slides)
 ```
 
 ### Quick Links
@@ -42,6 +49,20 @@ software-engineering/
 * [`Paper/`](Paper/) — Previous exam question papers (`2301CS405`):
   * [`Winter-2024 (Sem-5)`](Paper/2301CS405_273_Question_Paper.pdf) · [`Summer-2025 (Sem-4/5)`](Paper/2301CS405_3095_Question_Paper.pdf) · [`Winter-2025 (Sem-4/5)`](Paper/2301CS405_3464_Question_Paper.pdf) · [`Summer-2026 (Sem-4)`](Paper/2301CS405_4220_5058140_Question_Paper.pdf)
 * [`PDF/`](PDF/) — Official lab manual ([`Lab Manual.pdf`](PDF/Lab%20Manual.pdf)).
+* [`PPT/`](PPT/) — Chapter presentations (`364` slides total):
+  * [`Ch-1.pptx`](PPT/Ch-1.pptx) · [`Ch-2.pptx`](PPT/Ch-2.pptx) · [`Ch-3.pptx`](PPT/Ch-3.pptx) · [`Ch-4.pptx`](PPT/Ch-4.pptx) · [`Ch-5.pptx`](PPT/Ch-5.pptx)
+
+---
+
+## 📖 Chapter Overview (`PPT/`)
+
+| Chapter | Unit Title | Slides | Key Topics Covered |
+| :---: | :--- | :---: | :--- |
+| [**Ch-1**](PPT/Ch-1.pptx) | Software Development Process | 62 | Software characteristics & application domains, SE layered approach, process framework (`CPMCD`) & umbrella activities, software myths, SDLC models (Waterfall, Incremental, Prototyping, Spiral, RAD, Component-Based) & comparison |
+| [**Ch-2**](PPT/Ch-2.pptx) | Agile Development | 78 | Agility, Agile Manifesto & 12 principles, XP, ASD, DSDM, FDD, Traditional vs. Agile, Scrum roles, Planning Poker & T-Shirt sizing, Scrum & Sprint phases, Product/Sprint Backlog, velocity & burn-down chart |
+| [**Ch-3**](PPT/Ch-3.pptx) | Software Analysis & Design | 77 | Requirement Engineering tasks, functional vs. non-functional requirements, elicitation, QFD, analysis models, Good SRS characteristics & template, design concepts, FURPS attributes, architectural styles, component-level design, cohesion & coupling, UI golden rules & WebApp design pyramid |
+| [**Ch-4**](PPT/Ch-4.pptx) | Software Coding, Testing & Quality Management | 77 | Coding standards & guidelines, code review (walkthrough & inspection), documentation, verification vs. validation, testing strategies (Unit, Integration, Regression, Smoke, Alpha/Beta, System, Acceptance), Black-Box (EP, BVA), White-Box (statement, branch, path), OO & WebApp testing, FTR, SQA vs. SQC, reliability (`MTBF`), ISO 9001, Six Sigma & CMM |
+| [**Ch-5**](PPT/Ch-5.pptx) | Project Management & Configuration Management | 70 | W5HH principle, process/project/product metrics, LOC, Function Point Analysis (FPA), Use Case Points (UCP), estimation & COCOMO models (Basic, Intermediate, Complete), scheduling (PERT/CPM, Gantt), risk strategies & RMMM/RIS, maintenance types, re-engineering (reverse & forward), SCM process (change control, version control, audits, status reporting) |
 
 ---
 
